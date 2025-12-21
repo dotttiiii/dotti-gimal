@@ -17,3 +17,10 @@ A simple Streamlit app template for you to modify!
    ```
    $ streamlit run streamlit_app.py
    ```
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+
